@@ -48,7 +48,7 @@ Type the Player Name in the corresponding box, type the zone in the correspondin
 The “Roles to Clipboard” button will copy the current roles to the clipboard so you can paste them into the game.  This is useful if someone new joins, e.g.:
 Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chaos Sanctuary][MFer3 - Cows]
 
-![image](https://user-images.githubusercontent.com/108347485/176216997-ebdfc20b-6b90-41df-99e1-cfa914d7338f.png)
+![image](https://user-images.githubusercontent.com/108347485/185678366-1ffc4434-b703-427e-9744-6313dd01138c.png)
 
 ### Game configuration / setup
 **Game Name: **The name of the game you’re making in D2R.  The Game Run # will be appended onto this for the discord message.
@@ -61,7 +61,7 @@ Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chao
 **Warn2 Msg: **The text content that will be put on the clipboard.  If you provide a “{0}” in the text, it will place the warning time there.
 **Note: **This is the text content that will display beneath the Region in the discord text.  You can put any note you want here for your run.  {0} will be replaced with the Run Time’s minute value for your runs.
 
-![image](https://user-images.githubusercontent.com/108347485/176216949-1dfa38ff-69e1-40ce-9b54-4e9bb6924908.png)
+![image](https://user-images.githubusercontent.com/108347485/185678436-e97ea543-5150-4f1b-a2f6-ac3812462c60.png)
 
 ### The Timer
 **Start: **Starts the timer.  Copies the current player names, their zones and the current game time to the system clipboard
@@ -70,7 +70,6 @@ Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chao
 **Next Game: **Click at the end of a run.  This will increment the current game number and then put the discord game run description text on the system clipboard (so you can edit your post)
 
 ![image](https://user-images.githubusercontent.com/108347485/176216826-2af6742c-c740-4fb5-a41a-b613f462f085.png)
-
 
 ### Misc buttons / settings
 **Timezone: **This is the timezone that will be shown in the timstamps produced for the discord messages.
