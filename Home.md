@@ -58,7 +58,7 @@ Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chao
 **Warn1 Time: **When the first warning action should take place.  A sound will be played and text will be placed on the clipboard
 **Warn1 Msg: **The text content that will be put on the clipboard.  If you provide a “{0}” in the text, it will place the warning time there.
 **Warn2 Time: **When the second warning action should take place.  A sound will be played and text will be placed on the clipboard
-**Warn2 Msg: **The text content that will be put on the clipboard.  If you provide a “{0}” in the text, it will place the warning time there.
+**Advert: **This is a message you can copy to the clipboard via a hotkey so you can drive participants to your Discord or other coordinating medium.
 **Note: **This is the text content that will display beneath the Region in the discord text.  You can put any note you want here for your run.  {0} will be replaced with the Run Time’s minute value for your runs.
 
 ![image](https://user-images.githubusercontent.com/108347485/185678436-e97ea543-5150-4f1b-a2f6-ac3812462c60.png)
@@ -68,16 +68,17 @@ Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chao
 **Stop: **Pauses the current timer
 **Reset: **Resets the timer back to the Run Time value
 **Next Game: **Click at the end of a run.  This will increment the current game number and then put the discord game run description text on the system clipboard (so you can edit your post)
+**Auto Timer on NG: **When this is checked, the timer will automatically start after X seconds provided in the delay field
 
-![image](https://user-images.githubusercontent.com/108347485/176216826-2af6742c-c740-4fb5-a41a-b613f462f085.png)
+![image](https://user-images.githubusercontent.com/108347485/185678658-f73114c3-7b57-4a66-88ea-8ab5c313eaf2.png)
 
 ### Misc buttons / settings
-**Timezone: **This is the timezone that will be shown in the timstamps produced for the discord messages.
-**Num Padding: **This is how many digits the Game Name’s run # will have.  E.g. a value of 2 will display Run # 7 as “07”.
+
+**Overlay Settings: **Opens settings for the overlay.  Size, position and change colors for the overlay here.
+**Edit Key Bindings: **RunAssist provides 5 key bindings that can be used while in-game.  These toggle the timer, go to next game, copies the current roster and roles with run time, toggles the overlay on or off and finally copies the Advert to the clipboard.
+** Options: **Some more seldom modified options.  Timezone is the timezone that will be shown in the timstamps produced for the discord messages. Num Padding is how many digits the Game Name’s run # will have.  E.g. a value of 2 will display Run # 7 as “07”.  Region provides the Region for your game runs as well as whether to include in it in the game info text.
 **Current to Clipboard: **If you ever need to manually copy the current run information for discord to make an edit for your post.  E.g. if a new player joins mid-run.
 **Save to File: **This is there to manually save the current content to file so it will be auto-loaded the next time you start RunAssist.
 **About...: **Displays a brief description of RunAssist
 
-![image](https://user-images.githubusercontent.com/108347485/176216894-42b749c7-f9db-4bec-b705-234f9fa37e13.png)
-
- 
+![image](https://user-images.githubusercontent.com/108347485/185679040-facf8cd0-cec7-41c7-8b3f-ebe28c3a2d9e.png)
