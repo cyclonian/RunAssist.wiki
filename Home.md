@@ -41,7 +41,7 @@ RunAssist makes the text to post in discord like this:
 5. You may then paste the warning text into the game if you wish (Ctrl-V)
 6. When the timer is finished, a different sound will be played.  You end the run in game and make the next as normal.
 
-![image](https://user-images.githubusercontent.com/108347485/176217037-a32b0866-8c8b-4426-8e02-b4a4246e7a3a.png)
+![image](https://user-images.githubusercontent.com/108347485/185678142-c418ff3f-5ac6-4370-9657-cec0ca6dd106.png)
 
 ### Player Names and Zones
 Type the Player Name in the corresponding box, type the zone in the corresponding box.  Past names for both players and zones will be recalled and available via the dropdowns.  Partial matching will occur as you type.  The Clear button will clear the content in the Player Name and Player Zones boxes for the corresponding line.
