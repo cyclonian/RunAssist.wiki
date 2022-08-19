@@ -45,29 +45,43 @@ RunAssist makes the text to post in discord like this:
 
 ### Player Names and Zones
 Type the Player Name in the corresponding box, type the zone in the corresponding box.  Past names for both players and zones will be recalled and available via the dropdowns.  Partial matching will occur as you type.  The Clear button will clear the content in the Player Name and Player Zones boxes for the corresponding line.
+
 The “Roles to Clipboard” button will copy the current roles to the clipboard so you can paste them into the game.  This is useful if someone new joins, e.g.:
+
 Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chaos Sanctuary][MFer3 - Cows]
 
 ![image](https://user-images.githubusercontent.com/108347485/185678366-1ffc4434-b703-427e-9744-6313dd01138c.png)
 
 ### Game configuration / setup
 **Game Name: **The name of the game you’re making in D2R.  The Game Run # will be appended onto this for the discord message.
+
 **Password: **The password for users to provide in D2R
+
 **Region: **This is the region you’re running your game on (Americas, Europe or Asia)
+
 **Run Time: **This is how long each run will be.  Expecting a time format, e.g.: 6:00 for 6 minutes, or 5:30 for 5 minutes, 30 seconds.
+
 **Warn1 Time: **When the first warning action should take place.  A sound will be played and text will be placed on the clipboard
+
 **Warn1 Msg: **The text content that will be put on the clipboard.  If you provide a “{0}” in the text, it will place the warning time there.
+
 **Warn2 Time: **When the second warning action should take place.  A sound will be played and text will be placed on the clipboard
+
 **Advert: **This is a message you can copy to the clipboard via a hotkey so you can drive participants to your Discord or other coordinating medium.
+
 **Note: **This is the text content that will display beneath the Region in the discord text.  You can put any note you want here for your run.  {0} will be replaced with the Run Time’s minute value for your runs.
 
 ![image](https://user-images.githubusercontent.com/108347485/185678436-e97ea543-5150-4f1b-a2f6-ac3812462c60.png)
 
 ### The Timer
 **Start: **Starts the timer.  Copies the current player names, their zones and the current game time to the system clipboard
+
 **Stop: **Pauses the current timer
+
 **Reset: **Resets the timer back to the Run Time value
+
 **Next Game: **Click at the end of a run.  This will increment the current game number and then put the discord game run description text on the system clipboard (so you can edit your post)
+
 **Auto Timer on NG: **When this is checked, the timer will automatically start after X seconds provided in the delay field
 
 ![image](https://user-images.githubusercontent.com/108347485/185678658-f73114c3-7b57-4a66-88ea-8ab5c313eaf2.png)
@@ -75,10 +89,15 @@ Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chao
 ### Misc buttons / settings
 
 **Overlay Settings: **Opens settings for the overlay.  Size, position and change colors for the overlay here.
+
 **Edit Key Bindings: **RunAssist provides 5 key bindings that can be used while in-game.  These toggle the timer, go to next game, copies the current roster and roles with run time, toggles the overlay on or off and finally copies the Advert to the clipboard.
+
 **Options: **Some more seldom modified options.  Timezone is the timezone that will be shown in the timstamps produced for the discord messages. Num Padding is how many digits the Game Name’s run # will have.  E.g. a value of 2 will display Run # 7 as “07”.  Region provides the Region for your game runs as well as whether to include in it in the game info text.
+
 **Current to Clipboard: **If you ever need to manually copy the current run information for discord to make an edit for your post.  E.g. if a new player joins mid-run.
+
 **Save to File: **This is there to manually save the current content to file so it will be auto-loaded the next time you start RunAssist.
+
 **About...: **Displays a brief description of RunAssist
 
 ![image](https://user-images.githubusercontent.com/108347485/185679040-facf8cd0-cec7-41c7-8b3f-ebe28c3a2d9e.png)
