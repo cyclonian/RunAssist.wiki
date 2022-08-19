@@ -76,7 +76,7 @@ Time remaining in run: 05:55.461 >>> [GameHost - Pits][MFer1 - WSK][MFer2 - Chao
 
 **Overlay Settings: **Opens settings for the overlay.  Size, position and change colors for the overlay here.
 **Edit Key Bindings: **RunAssist provides 5 key bindings that can be used while in-game.  These toggle the timer, go to next game, copies the current roster and roles with run time, toggles the overlay on or off and finally copies the Advert to the clipboard.
-** Options: **Some more seldom modified options.  Timezone is the timezone that will be shown in the timstamps produced for the discord messages. Num Padding is how many digits the Game Name’s run # will have.  E.g. a value of 2 will display Run # 7 as “07”.  Region provides the Region for your game runs as well as whether to include in it in the game info text.
+**Options: **Some more seldom modified options.  Timezone is the timezone that will be shown in the timstamps produced for the discord messages. Num Padding is how many digits the Game Name’s run # will have.  E.g. a value of 2 will display Run # 7 as “07”.  Region provides the Region for your game runs as well as whether to include in it in the game info text.
 **Current to Clipboard: **If you ever need to manually copy the current run information for discord to make an edit for your post.  E.g. if a new player joins mid-run.
 **Save to File: **This is there to manually save the current content to file so it will be auto-loaded the next time you start RunAssist.
 **About...: **Displays a brief description of RunAssist
